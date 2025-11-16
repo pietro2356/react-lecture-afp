@@ -1,6 +1,10 @@
 import './App.css';
 import { BrowserRouter, Link, Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
+import Login from "./pages/Login.tsx";
+import Dashboard from "./pages/Dashboard.tsx";
+import Profile from "./pages/Profile.tsx";
+import Settings from "./pages/Settings.tsx";
 
 function App(){
 
@@ -11,12 +15,16 @@ function App(){
               <Link to='/login'>Login</Link>
               <Link to='/dashboard'>Dashboard</Link>
               <Link to='/settings'>Settings</Link>
+              <Link to='/profile'>Profile</Link>
+              <Link to='/profile:pit'>Profile pit</Link>
           </nav>
           <Routes>
             <Route path='/' element={<Home/>}/>
-            <Route path='/login' element={<h1>Login page</h1>}/>
-            <Route path='/dashboard' element={<h1>Dashboard page</h1>}/>
-            <Route path='/settings' element={<h1>Settings page</h1>}/>
+            <Route path='/login' element={<Login/>}/>
+            <Route path='/dashboard' element={<Dashboard/>}/>
+            <Route path='/settings' element={<Settings/>}/>
+            <Route path='/profile' element={<Profile/>}/>
+            <Route path='/profile/:name' element={<Profile/>}/>
           </Routes>
       </BrowserRouter>
     // <div className="bord">
