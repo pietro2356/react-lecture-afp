@@ -1,6 +1,7 @@
 import './App.css';
 import Counter from './components/Counter';
 import Saluta from './components/Saluta';
+import Timer from "./components/Timer.tsx";
 
 function App(){
 
@@ -18,6 +19,7 @@ function App(){
       <h2>General Kenobi</h2>
       <hr/>
       <Counter/>
+        <Timer/>
     </div>
   );
 }
