@@ -9,7 +9,7 @@ export default function Timer() {
        }, 1000);
 
        return () => clearInterval(timer);
-    });
+    }, [secondi]);
 
     return (
         <p>Timer: {secondi}</p>
