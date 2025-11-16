@@ -44,3 +44,11 @@
 .bord{
   border: 1px solid red;
 }
+
+nav>a{
+    text-decoration: none;
+    margin: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #F3F3F3;
+}
