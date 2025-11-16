@@ -5,6 +5,7 @@ import Login from "./pages/Login.tsx";
 import Dashboard from "./pages/Dashboard.tsx";
 import Profile from "./pages/Profile.tsx";
 import Settings from "./pages/Settings.tsx";
+import LoginForm from "./pages/LoginForm.tsx";
 
 function App(){
 
@@ -13,6 +14,7 @@ function App(){
           <nav>
               <Link to='/'>Home</Link>
               <Link to='/login'>Login</Link>
+              <Link to='/loginform'>LoginForm</Link>
               <Link to='/dashboard'>Dashboard</Link>
               <Link to='/settings'>Settings</Link>
               <Link to='/profile'>Profile</Link>
@@ -21,6 +23,7 @@ function App(){
           <Routes>
             <Route path='/' element={<Home/>}/>
             <Route path='/login' element={<Login/>}/>
+            <Route path='/loginform' element={<LoginForm/>}/>
             <Route path='/dashboard' element={<Dashboard/>}/>
             <Route path='/settings' element={<Settings/>}/>
             <Route path='/profile' element={<Profile/>}/>
