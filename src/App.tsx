@@ -1,24 +1,36 @@
 import './App.css';
-import Counter from './components/Counter';
-import Saluta from './components/Saluta';
+import {BrowserRouter, Link, Route, Routes} from "react-router-dom";
+import Home from "./pages/Home.tsx";
+import Timer from "./components/Timer.tsx";
+import Dashboard from "./pages/Dashboard.tsx";
+import Login from "./pages/Login.tsx";
+import Profile from "./pages/Profile.tsx";
+import PageNotFound from "./pages/PageNotFound.tsx";
 
 function App(){
 
   return (
-    <div className="bord">
-      <Saluta 
-        nome={'Pietro'}
-        cognome='Rocchio'
-        cf='RCCPTR01A19H612K'
-        // studente={true}
-        // eta={24}
-        //email='pietro.roccio@gmail.com'
-      />
-      <h1>Hello There</h1>
-      <h2>General Kenobi</h2>
-      <hr/>
-      <Counter/>
-    </div>
+      <>
+          <Timer/>
+          <BrowserRouter>
+              <nav>
+                  <Link to='/home'>Home</Link>
+                  <Link to='/dashboard'>Dashboard</Link>
+                  <Link to='/login'>Login</Link>
+                  <Link to='/profile'>Profile</Link>
+                  <Link to='/profile/pietro'>Pit</Link>
+              </nav>
+
+              <Routes>
+                  <Route path='/home' element={<Home/>} />
+                  <Route path='/dashboard' element={<Dashboard/>} />
+                  <Route path='/login' element={<Login/>} />
+                  <Route path='/profile' element={<Profile/>} />
+                  <Route path='/profile/:userName' element={<Profile/>} />
+                  <Route path='/*' element={<PageNotFound/>} />
+              </Routes>
+          </BrowserRouter>
+      </>
   );
 }
 
